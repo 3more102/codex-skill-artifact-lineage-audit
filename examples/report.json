@@ -1,0 +1,44 @@
+{
+  "artifact_count": 5,
+  "classification": "branch_review",
+  "edge_count": 4,
+  "issues": [],
+  "limitation": "Manifest declarations only; no artifact/content/build/authenticity verification.",
+  "required_output_coverage": "assessed",
+  "required_outputs": {
+    "report": {
+      "ancestry": [
+        "intermediate",
+        "sourceA",
+        "sourceB"
+      ],
+      "missing_required_sources": [],
+      "required_sources": [
+        "sourceA",
+        "sourceB"
+      ],
+      "source_roots": [
+        "sourceA",
+        "sourceB"
+      ]
+    }
+  },
+  "roots": [
+    "sourceA",
+    "sourceB"
+  ],
+  "terminals": [
+    "extra",
+    "report"
+  ],
+  "topological_order": [
+    "sourceA",
+    "extra",
+    "sourceB",
+    "intermediate",
+    "report"
+  ],
+  "unreferenced_artifacts": [
+    "extra"
+  ]
+}

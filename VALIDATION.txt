@@ -1,0 +1,6 @@
+41/41 actual subprocess CLI regression tests passed (3.765s; see test-results.txt).
+Official local skill-creator quick_validate.py: Skill is valid!
+Synthetic sample exit 3: five declared artifacts, four parent edges, two source roots, both required source ancestry checks satisfied, one unreferenced preview branch.
+Tests cover DAG order, shared ancestors, multi-output coverage, cycles including blocked descendants, self-loop, unknown/duplicate references, source/derived invariants, required terminal and ancestry checks, absent inventory declaration review, input limits, strict parser, 1,500-node iterative chain, byte-identical sample replay and input preservation.
+Original synthetic labels only; no actual user data, secrets, third-party code or artifact contents.
+No live Codex invocation, actual build, artifact hashes, provenance authenticity verification or production validation.

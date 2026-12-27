@@ -1,0 +1,46 @@
+test_ancestry_not_required_output (test_audit.Tests.test_ancestry_not_required_output) ... ok
+test_ancestry_without_outputs (test_audit.Tests.test_ancestry_without_outputs) ... ok
+test_bad_kind (test_audit.Tests.test_bad_kind) ... ok
+test_bad_label (test_audit.Tests.test_bad_label) ... ok
+test_boolean_schema (test_audit.Tests.test_boolean_schema) ... ok
+test_chain (test_audit.Tests.test_chain) ... ok
+test_cycle (test_audit.Tests.test_cycle) ... ok
+test_cycle_downstream (test_audit.Tests.test_cycle_downstream) ... ok
+test_deep_valid_chain_iterative (test_audit.Tests.test_deep_valid_chain_iterative) ... ok
+test_derived_no_parent (test_audit.Tests.test_derived_no_parent) ... ok
+test_duplicate_id (test_audit.Tests.test_duplicate_id) ... ok
+test_duplicate_json_keys (test_audit.Tests.test_duplicate_json_keys) ... ok
+test_duplicate_output (test_audit.Tests.test_duplicate_output) ... ok
+test_duplicate_parent (test_audit.Tests.test_duplicate_parent) ... ok
+test_duplicate_required_source (test_audit.Tests.test_duplicate_required_source) ... ok
+test_edges_bound (test_audit.Tests.test_edges_bound) ... ok
+test_empty_inventory (test_audit.Tests.test_empty_inventory) ... ok
+test_empty_outputs (test_audit.Tests.test_empty_outputs) ... ok
+test_inventory_bound (test_audit.Tests.test_inventory_bound) ... ok
+test_malformed (test_audit.Tests.test_malformed) ... ok
+test_missing_ancestry (test_audit.Tests.test_missing_ancestry) ... ok
+test_missing_parent (test_audit.Tests.test_missing_parent) ... ok
+test_missing_producer (test_audit.Tests.test_missing_producer) ... ok
+test_multi_output_coverage (test_audit.Tests.test_multi_output_coverage) ... ok
+test_multiple_sources (test_audit.Tests.test_multiple_sources) ... ok
+test_nan (test_audit.Tests.test_nan) ... ok
+test_nonterminal_output (test_audit.Tests.test_nonterminal_output) ... ok
+test_order_invariant (test_audit.Tests.test_order_invariant) ... ok
+test_output_coverage_not_assessed (test_audit.Tests.test_output_coverage_not_assessed) ... ok
+test_oversized (test_audit.Tests.test_oversized) ... ok
+test_required_non_source (test_audit.Tests.test_required_non_source) ... ok
+test_sample_exact (test_audit.Tests.test_sample_exact) ... ok
+test_self_loop (test_audit.Tests.test_self_loop) ... ok
+test_source_has_parent (test_audit.Tests.test_source_has_parent) ... ok
+test_source_producer (test_audit.Tests.test_source_producer) ... ok
+test_source_required_output (test_audit.Tests.test_source_required_output) ... ok
+test_unknown_output (test_audit.Tests.test_unknown_output) ... ok
+test_unknown_required_source (test_audit.Tests.test_unknown_required_source) ... ok
+test_unknown_top_field (test_audit.Tests.test_unknown_top_field) ... ok
+test_unreferenced_branch (test_audit.Tests.test_unreferenced_branch) ... ok
+test_unreferenced_root (test_audit.Tests.test_unreferenced_root) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 3.765s
+
+OK
